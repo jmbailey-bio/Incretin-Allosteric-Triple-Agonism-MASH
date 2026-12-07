@@ -1,0 +1,11 @@
+gene,variant_short,rsid,domain,wootten_position,gnomad_exome_af,clinvar_significance,sim1_ref_pdb,res_in_sim1_pdb,dist_to_SIM1_A,dist_to_BETP_9NTU_A,dist_to_Orforglipron_6XOX_A,dist_to_Danuglipron_6X1A_A,res_in_6XOX
+GLP1R,R131Q,rs3765467,ECD,ECD,0.0360507,Not_in_ClinVar,9XN2,Unresolved_in_cryoEM,,,,,Unresolved_in_cryoEM
+GLP1R,T149M,rs367543060,TM1,1.44b,8e-06,Not_in_ClinVar,9XN2,THR,18.71,21.79,7.7,11.22,THR
+GLP1R,G168S,rs6923761,TM1,1.63b,0.229899,Not_in_ClinVar,9XN2,GLY,14.61,24.46,32.39,34.48,GLY
+GLP1R,A316T,rs10305492,TM5,5.46b,0.0102205,Not_in_ClinVar,9XN2,ALA,9.64,22.97,18.1,17.21,ALA
+GLP1R,R421Q,rs10305510,H8,8.62b,0.001524,Not_in_ClinVar,9XN2,ARG,25.1,26.86,46.02,50.6,ARG
+GIPR,R190Q,rs139215588,TM2,2.67b,0.0004932,Not_in_ClinVar,9XN3,ARG,18.82,,,,NA_GIPR
+GIPR,E288G,rs143430880,ECL2,ECL2,0.0014195,Not_in_ClinVar,9XN3,GLU,21.68,,,,NA_GIPR
+GIPR,E354Q,rs1800437,TM6,6.53b,0.18196,Not_in_ClinVar,9XN3,GLU,8.81,,,,NA_GIPR
+GCGR,G40S,rs1801483,ECD,ECD,0.0074019,Benign; Benign/Likely benign,9XN4,Unresolved_in_cryoEM,,,,,NA_GCGR
+GCGR,P86S,rs2143128666,ECD,ECD,,Pathogenic,9XN4,Unresolved_in_cryoEM,,,,,NA_GCGR

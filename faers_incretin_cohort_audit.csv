@@ -1,0 +1,5 @@
+cohort,n_dedup_reports,occr_US,occr_Known_NonUS,occr_Unknown_Missing,occr_Invalid_Code,occr_Unknown_pct,reporter_US,reporter_Known_NonUS,reporter_Unknown_Missing,reporter_Invalid_Code,hcp_md_ph_hp_n,hcp_md_ph_hp_pct,hosp_n,hosp_pct,death_n,death_pct,co_gemfibrozil_n,co_glp1ra_n,co_cyclosporine_n,raw_faers_demo_rows,fda_delete_file_unique_caseids,demo_matched_deleted_caseids,demo_removed_deleted_rows,unique_dedup_faers_total,excluded_dual_ps_sema_tirz
+Semaglutide_PS,44455,36585,6975,895,0,2.01,37433,7004,18,0,8095,18.21,6727,15.13,380,0.85,9,44455,20,2064887,24011,5541,6015,1899130,1
+Tirzepatide_PS,88722,73013,8725,6984,0,7.87,78684,10033,5,0,5434,6.12,6025,6.79,542,0.61,6,88722,20,2064887,24011,5541,6015,1899130,1
+Resmetirom_PS,1573,1265,2,306,0,19.45,1572,1,0,0,592,37.64,127,8.07,106,6.74,4,200,8,2064887,24011,5541,6015,1899130,1
+Resmetirom_AnyRole,1757,1432,2,323,0,18.38,1756,1,0,0,642,36.54,147,8.37,110,6.26,4,238,10,2064887,24011,5541,6015,1899130,1

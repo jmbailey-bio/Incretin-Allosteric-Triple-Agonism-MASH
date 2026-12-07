@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite this preprint."
+type: software
+title: "Intracellular Gαs-Interface Allosteric Incretin Agonism for MASH: Multi-Cohort Human Liver Transcriptomics, Official 2025–2026 FDA FAERS Forensics, and 3D Structure-Guided Optimization of SIM1"
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+doi: "10.5281/zenodo.24918244"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/Incretin-Allosteric-Triple-Agonism-MASH"
+keywords:
+  - MASH
+  - MASLD
+  - GLP-1R
+  - GIPR
+  - GCGR
+  - THRB
+  - SIM1
+  - PCO371
+  - resmetirom
+  - semaglutide
+  - tirzepatide
+  - FDA FAERS
+  - cryo-EM
+  - intracellular allosteric agonist

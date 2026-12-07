@@ -1,0 +1,15 @@
+drug_cohort,event_subset,n_total_reports,n_with_start_to_stop_dates,median_start_to_stop_days,iqr_start_to_stop_days,n_with_start_to_init_fda_dates,median_start_to_init_fda_receipt_days,iqr_start_to_init_fda_receipt_days,n_fallback_fda_dt_only,n_with_start_to_fda_any_dates,median_start_to_fda_any_days
+Semaglutide_PS,All_Reports,44455,4716,42.5,15.0-164.2,10116,230.0,70.0-519.5,0,10116,230.0
+Semaglutide_PS,Optic_Ischaemic_Neuropathy,887,132,273.0,143.2-519.8,225,470.0,246.0-903.0,0,225,470.0
+Semaglutide_PS,Pancreatitis_Acute,150,47,98.0,30.0-336.5,58,221.5,90.2-730.2,0,58,221.5
+Semaglutide_PS,Cholelithiasis,403,135,134.0,33.0-356.5,180,1121.0,446.5-1619.8,0,180,1121.0
+Semaglutide_PS,Impaired_Gastric_Emptying,2711,1123,89.0,30.0-282.0,1224,1176.5,868.0-1560.0,0,1224,1176.5
+Tirzepatide_PS,All_Reports,88722,3498,30.5,10.0-105.8,12699,70.0,27.0-184.0,0,12699,70.0
+Tirzepatide_PS,Optic_Ischaemic_Neuropathy,140,18,114.0,36.8-216.8,27,194.0,93.0-360.5,0,27,194.0
+Tirzepatide_PS,Pancreatitis_Acute,235,78,95.0,32.5-211.2,113,213.0,105.0-329.0,0,113,213.0
+Tirzepatide_PS,Cholelithiasis,529,116,115.0,48.5-201.5,182,259.5,159.2-399.5,0,182,259.5
+Tirzepatide_PS,Injection_Site_Any,11883,208,21.0,7.0-54.5,1463,59.0,26.0-134.0,0,1463,59.0
+Resmetirom_AnyRole,All_Reports,1757,103,34.0,8.0-78.0,249,103.0,55.0-157.0,0,249,103.0
+Resmetirom_AnyRole,Hepatobiliary_DILI_Composite,420,37,59.0,25.0-95.0,60,119.5,60.0-199.2,0,60,119.5
+Resmetirom_AnyRole,Gallbladder_Biliary_Composite,31,5,79.0,79.0-79.0,12,135.0,105.2-265.0,0,12,135.0
+Resmetirom_AnyRole,Pruritus,213,13,19.0,4.0-99.0,32,69.5,45.5-142.5,0,32,69.5
